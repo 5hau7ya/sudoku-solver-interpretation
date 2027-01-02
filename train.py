@@ -9,6 +9,7 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 from model import Attention
+from evaluate import evaluate
 
 
 def load(path, device):
@@ -47,7 +48,13 @@ def train(args):
     schedule = torch.optim.lr_scheduler.OneCycleLR(optimizer, args.learning_rate, total_steps=steps)
     output = Path(args.output_dir)
     output.mkdir(parents=True, exist_ok=True)
-    best, history = -1, []
+    if args.sequential_val_size < 1 or args.sequential_val_every < 1:
+        raise ValueError('Sequential validation size and frequency must be positive')
+    best, best_sequential, history = -1, -1, []
+    subset_puzzles = val_puzzles[:args.sequential_val_size]
+    subset_solutions = val_solutions[:args.sequential_val_size]
+    print(f'Sequential validation: {len(subset_puzzles):,} fixed puzzles every '
+          f'{args.sequential_val_every} epochs and on the final epoch')
     for epoch in range(1, args.epochs + 1):
         start = time.perf_counter()
         model.train()
@@ -74,7 +81,6 @@ def train(args):
         metrics = validate(model, val_puzzles, val_solutions, args.eval_batch_size)
         record = {'epoch': epoch, 'train_loss': total_loss / total_blanks,
                   'seconds': time.perf_counter() - start, **metrics}
-        history.append(record)
         print(f"Epoch {epoch:3d} | loss {record['train_loss']:.4f} | "
               f"val cells {metrics['cell_accuracy']:.2%} | val solved {metrics['solve_rate']:.2%} | "
               f"{record['seconds']:.1f}s", flush=True)
@@ -84,8 +90,21 @@ def train(args):
                         'validation': metrics, 'args': vars(args)}, output / 'best.pt')
         torch.save({'model_state_dict': model.state_dict(), 'epoch': epoch,
                     'validation': metrics, 'args': vars(args)}, output / 'last.pt')
+        if epoch % args.sequential_val_every == 0 or epoch == args.epochs:
+            sequential = evaluate(model, subset_puzzles, subset_solutions,
+                                  args.eval_batch_size, 'one_at_a_time')
+            record['one_at_a_time'] = sequential
+            print(f"  One-at-a-time validation: cells {sequential['cell_accuracy']:.2%} | "
+                  f"solved {sequential['solve_rate']:.2%}", flush=True)
+            if sequential['solve_rate'] > best_sequential:
+                best_sequential = sequential['solve_rate']
+                torch.save({'model_state_dict': model.state_dict(), 'epoch': epoch,
+                            'validation': sequential, 'args': vars(args)},
+                           output / 'best_sequential.pt')
+        history.append(record)
         (output / 'history.json').write_text(json.dumps(history, indent=2))
     print(f'Best validation cell accuracy: {best:.2%}')
+    print(f'Best one-at-a-time validation solve rate: {best_sequential:.2%}')
 
 
 if __name__ == '__main__':
@@ -95,6 +114,8 @@ if __name__ == '__main__':
     parser.add_argument('--epochs', type=int, default=10)
     parser.add_argument('--batch-size', type=int, default=512)
     parser.add_argument('--eval-batch-size', type=int, default=512)
+    parser.add_argument('--sequential-val-size', type=int, default=2000)
+    parser.add_argument('--sequential-val-every', type=int, default=5)
     parser.add_argument('--learning-rate', type=float, default=0.004)
     parser.add_argument('--seed', type=int, default=0)
     train(parser.parse_args())

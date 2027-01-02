@@ -4,7 +4,6 @@ import json
 from pathlib import Path
 import torch
 from model import Attention
-from train import load
 
 
 @torch.no_grad()
@@ -38,6 +37,7 @@ def evaluate(model, puzzles, solutions, batch_size, method):
 
 
 if __name__ == '__main__':
+    from train import load
     parser = argparse.ArgumentParser()
     parser.add_argument('--data-dir', default='data')
     parser.add_argument('--split', choices=['val', 'test'], default='test')
