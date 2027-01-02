@@ -1,142 +1,330 @@
 [
   {
     "epoch": 1,
-    "train_loss": 1.1028133913339366,
-    "seconds": 275.78109919400003,
-    "cell_accuracy": 0.5141049739427884,
+    "train_loss": 1.1073037190599264,
+    "seconds": 256.02347874400004,
+    "cell_accuracy": 0.5129460524700373,
     "solve_rate": 0.0
   },
   {
     "epoch": 2,
-    "train_loss": 0.7978442421676829,
-    "seconds": 278.605010194,
-    "cell_accuracy": 0.5815827798028034,
+    "train_loss": 0.8427456963750035,
+    "seconds": 256.87075127899993,
+    "cell_accuracy": 0.5487184480542114,
     "solve_rate": 0.0
   },
   {
     "epoch": 3,
-    "train_loss": 0.6926108439927731,
-    "seconds": 278.220038432,
-    "cell_accuracy": 0.6091785169474185,
+    "train_loss": 0.7455578794529127,
+    "seconds": 256.998813898,
+    "cell_accuracy": 0.5905010068681532,
     "solve_rate": 0.0
   },
   {
     "epoch": 4,
-    "train_loss": 0.6470961448725375,
-    "seconds": 278.54192772700003,
-    "cell_accuracy": 0.6228343867700206,
+    "train_loss": 0.6818569444163043,
+    "seconds": 257.43929832999993,
+    "cell_accuracy": 0.6099701820265215,
     "solve_rate": 0.0
   },
   {
     "epoch": 5,
-    "train_loss": 0.6165022154097541,
-    "seconds": 278.78203953,
-    "cell_accuracy": 0.6336841496232888,
-    "solve_rate": 0.0
+    "train_loss": 0.6437973442726002,
+    "seconds": 257.21865939300005,
+    "cell_accuracy": 0.6210009271371782,
+    "solve_rate": 0.0,
+    "one_at_a_time": {
+      "puzzles": 2000,
+      "blank_cells": 113341,
+      "cell_accuracy": 0.8488190504759973,
+      "solve_rate": 0.631
+    }
   },
   {
     "epoch": 6,
-    "train_loss": 0.625360798368314,
-    "seconds": 279.77270751900005,
-    "cell_accuracy": 0.6210058662241245,
+    "train_loss": 0.6256002339119526,
+    "seconds": 257.2334996000002,
+    "cell_accuracy": 0.6264014659210057,
     "solve_rate": 0.0
   },
   {
     "epoch": 7,
-    "train_loss": 0.5920500172342046,
-    "seconds": 278.9988327849999,
-    "cell_accuracy": 0.6427223259430481,
+    "train_loss": 0.6131363908704659,
+    "seconds": 257.3422837090002,
+    "cell_accuracy": 0.6322394666915032,
     "solve_rate": 0.0
   },
   {
     "epoch": 8,
-    "train_loss": 0.5817050728275844,
-    "seconds": 279.145003699,
-    "cell_accuracy": 0.6466446665622403,
+    "train_loss": 0.6034354872595743,
+    "seconds": 257.5672067810001,
+    "cell_accuracy": 0.6352731244522906,
     "solve_rate": 0.0
   },
   {
     "epoch": 9,
-    "train_loss": 0.5736879793849075,
-    "seconds": 279.2845340839999,
-    "cell_accuracy": 0.6479051921093147,
+    "train_loss": 0.5959031967683415,
+    "seconds": 257.51668878300006,
+    "cell_accuracy": 0.6377172669068474,
     "solve_rate": 0.0
   },
   {
     "epoch": 10,
-    "train_loss": 0.5668171459378933,
-    "seconds": 278.98218304400007,
-    "cell_accuracy": 0.6519898170138845,
-    "solve_rate": 0.0
+    "train_loss": 0.590677251757867,
+    "seconds": 257.579168191,
+    "cell_accuracy": 0.6404704550874712,
+    "solve_rate": 0.0,
+    "one_at_a_time": {
+      "puzzles": 2000,
+      "blank_cells": 113341,
+      "cell_accuracy": 0.8943189137205424,
+      "solve_rate": 0.7485
+    }
   },
   {
     "epoch": 11,
-    "train_loss": 0.5610067811006734,
-    "seconds": 278.63582850099965,
-    "cell_accuracy": 0.6540621167797718,
+    "train_loss": 0.5839234711838108,
+    "seconds": 257.48676413400017,
+    "cell_accuracy": 0.6446510393955687,
     "solve_rate": 0.0
   },
   {
     "epoch": 12,
-    "train_loss": 0.5549449876688566,
-    "seconds": 278.3343633620002,
-    "cell_accuracy": 0.6576097923748965,
+    "train_loss": 0.5788047719204237,
+    "seconds": 257.5370913460001,
+    "cell_accuracy": 0.6467554432266067,
     "solve_rate": 0.0
   },
   {
     "epoch": 13,
-    "train_loss": 0.5493224435660947,
-    "seconds": 278.6330431370002,
-    "cell_accuracy": 0.6604726988441125,
+    "train_loss": 0.5719549006561654,
+    "seconds": 257.60414456399985,
+    "cell_accuracy": 0.6487166135362028,
     "solve_rate": 0.0
   },
   {
     "epoch": 14,
-    "train_loss": 0.5436862180951041,
-    "seconds": 279.79503934000013,
-    "cell_accuracy": 0.6626268463365381,
+    "train_loss": 0.5667948409550262,
+    "seconds": 257.64800347499977,
+    "cell_accuracy": 0.6522484134947145,
     "solve_rate": 0.0
   },
   {
     "epoch": 15,
-    "train_loss": 0.5378136663233903,
-    "seconds": 279.20965518199955,
-    "cell_accuracy": 0.6655405548429159,
-    "solve_rate": 0.0
+    "train_loss": 0.5617159407789886,
+    "seconds": 257.72756691400036,
+    "cell_accuracy": 0.6532930303838518,
+    "solve_rate": 0.0,
+    "one_at_a_time": {
+      "puzzles": 2000,
+      "blank_cells": 113341,
+      "cell_accuracy": 0.9091414404319708,
+      "solve_rate": 0.789
+    }
   },
   {
     "epoch": 16,
-    "train_loss": 0.5331387424476518,
-    "seconds": 279.6916683689997,
-    "cell_accuracy": 0.6677186921862234,
+    "train_loss": 0.558307263244962,
+    "seconds": 257.67430486899957,
+    "cell_accuracy": 0.6551437768210061,
     "solve_rate": 0.0
   },
   {
     "epoch": 17,
-    "train_loss": 0.5283507729273477,
-    "seconds": 279.64269676299955,
-    "cell_accuracy": 0.6695144030831192,
+    "train_loss": 0.5549919587711103,
+    "seconds": 257.45603055300035,
+    "cell_accuracy": 0.6562063860983047,
     "solve_rate": 0.0
   },
   {
     "epoch": 18,
-    "train_loss": 0.5247807611974397,
-    "seconds": 279.34476522600016,
-    "cell_accuracy": 0.6707932738102798,
+    "train_loss": 0.5525336166648203,
+    "seconds": 257.57296311499977,
+    "cell_accuracy": 0.6576824675113917,
     "solve_rate": 0.0
   },
   {
     "epoch": 19,
-    "train_loss": 0.5217950438033081,
-    "seconds": 278.44742938500076,
-    "cell_accuracy": 0.6716392688457918,
+    "train_loss": 0.5499101819332022,
+    "seconds": 257.5699142230005,
+    "cell_accuracy": 0.6588300996425512,
     "solve_rate": 0.0
   },
   {
     "epoch": 20,
-    "train_loss": 0.5202818685349472,
-    "seconds": 278.3849230579999,
-    "cell_accuracy": 0.6718812841061593,
+    "train_loss": 0.5473049055442043,
+    "seconds": 257.5736155330005,
+    "cell_accuracy": 0.6599498612116568,
+    "solve_rate": 0.0,
+    "one_at_a_time": {
+      "puzzles": 2000,
+      "blank_cells": 113341,
+      "cell_accuracy": 0.9182996444358176,
+      "solve_rate": 0.8025
+    }
+  },
+  {
+    "epoch": 21,
+    "train_loss": 0.5444999509119925,
+    "seconds": 257.58095122600025,
+    "cell_accuracy": 0.6621043614960072,
     "solve_rate": 0.0
+  },
+  {
+    "epoch": 22,
+    "train_loss": 0.5420772747267901,
+    "seconds": 257.6431371490007,
+    "cell_accuracy": 0.6634153362883185,
+    "solve_rate": 0.0
+  },
+  {
+    "epoch": 23,
+    "train_loss": 0.5395239395627188,
+    "seconds": 257.3917478959993,
+    "cell_accuracy": 0.6639639277312798,
+    "solve_rate": 0.0
+  },
+  {
+    "epoch": 24,
+    "train_loss": 0.5358125854133547,
+    "seconds": 257.54902814900015,
+    "cell_accuracy": 0.6654188416288827,
+    "solve_rate": 0.0
+  },
+  {
+    "epoch": 25,
+    "train_loss": 0.5339437680865162,
+    "seconds": 257.592270356,
+    "cell_accuracy": 0.6667287580454199,
+    "solve_rate": 0.0,
+    "one_at_a_time": {
+      "puzzles": 2000,
+      "blank_cells": 113341,
+      "cell_accuracy": 0.9264079194642716,
+      "solve_rate": 0.824
+    }
+  },
+  {
+    "epoch": 26,
+    "train_loss": 0.5305635364862945,
+    "seconds": 257.6397329780002,
+    "cell_accuracy": 0.667859808956117,
+    "solve_rate": 0.0
+  },
+  {
+    "epoch": 27,
+    "train_loss": 0.5278778265553404,
+    "seconds": 257.55024230599975,
+    "cell_accuracy": 0.6696636340672817,
+    "solve_rate": 0.0
+  },
+  {
+    "epoch": 28,
+    "train_loss": 0.5255126807560762,
+    "seconds": 257.48485863399947,
+    "cell_accuracy": 0.6705110402704926,
+    "solve_rate": 0.0
+  },
+  {
+    "epoch": 29,
+    "train_loss": 0.5233391616437417,
+    "seconds": 257.4648654020002,
+    "cell_accuracy": 0.6717401673362657,
+    "solve_rate": 0.0
+  },
+  {
+    "epoch": 30,
+    "train_loss": 0.5208642856971235,
+    "seconds": 257.48555954600033,
+    "cell_accuracy": 0.672596393337595,
+    "solve_rate": 0.0,
+    "one_at_a_time": {
+      "puzzles": 2000,
+      "blank_cells": 113341,
+      "cell_accuracy": 0.9359543325010367,
+      "solve_rate": 0.844
+    }
+  },
+  {
+    "epoch": 31,
+    "train_loss": 0.5173452457507101,
+    "seconds": 257.6582211170007,
+    "cell_accuracy": 0.6738763224405299,
+    "solve_rate": 0.0
+  },
+  {
+    "epoch": 32,
+    "train_loss": 0.5157146858745678,
+    "seconds": 257.38542440200035,
+    "cell_accuracy": 0.6751753023074003,
+    "solve_rate": 0.0
+  },
+  {
+    "epoch": 33,
+    "train_loss": 0.5138301041529703,
+    "seconds": 257.50166288500077,
+    "cell_accuracy": 0.6761938125941073,
+    "solve_rate": 0.0
+  },
+  {
+    "epoch": 34,
+    "train_loss": 0.5115436527140942,
+    "seconds": 257.5718179630003,
+    "cell_accuracy": 0.677006997980619,
+    "solve_rate": 2e-05
+  },
+  {
+    "epoch": 35,
+    "train_loss": 0.5092862801568923,
+    "seconds": 257.5128820059999,
+    "cell_accuracy": 0.6777651478268722,
+    "solve_rate": 2e-05,
+    "one_at_a_time": {
+      "puzzles": 2000,
+      "blank_cells": 113341,
+      "cell_accuracy": 0.9410804563220724,
+      "solve_rate": 0.858
+    }
+  },
+  {
+    "epoch": 36,
+    "train_loss": 0.5078087344594653,
+    "seconds": 257.66960456500055,
+    "cell_accuracy": 0.6784209880149528,
+    "solve_rate": 2e-05
+  },
+  {
+    "epoch": 37,
+    "train_loss": 0.5057397489134544,
+    "seconds": 257.54404253899884,
+    "cell_accuracy": 0.6789420616877848,
+    "solve_rate": 2e-05
+  },
+  {
+    "epoch": 38,
+    "train_loss": 0.5046961248937751,
+    "seconds": 257.65622173500014,
+    "cell_accuracy": 0.6792870921901746,
+    "solve_rate": 0.0
+  },
+  {
+    "epoch": 39,
+    "train_loss": 0.5039318196596954,
+    "seconds": 257.6648884799997,
+    "cell_accuracy": 0.6794871252114988,
+    "solve_rate": 2e-05
+  },
+  {
+    "epoch": 40,
+    "train_loss": 0.5031000362294444,
+    "seconds": 257.5545767600015,
+    "cell_accuracy": 0.679461724192918,
+    "solve_rate": 2e-05,
+    "one_at_a_time": {
+      "puzzles": 2000,
+      "blank_cells": 113341,
+      "cell_accuracy": 0.9380012528564244,
+      "solve_rate": 0.8535
+    }
   }
 ]

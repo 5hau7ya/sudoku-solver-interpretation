@@ -2,13 +2,13 @@
   "all_at_once": {
     "puzzles": 50000,
     "blank_cells": 2835153,
-    "cell_accuracy": 0.6722049921115368,
+    "cell_accuracy": 0.6796440968088847,
     "solve_rate": 0.0
   },
   "one_at_a_time": {
     "puzzles": 50000,
     "blank_cells": 2835153,
-    "cell_accuracy": 0.9268321674350556,
-    "solve_rate": 0.82464
+    "cell_accuracy": 0.9333118882825724,
+    "solve_rate": 0.84184
   }
 }
